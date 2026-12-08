@@ -1,0 +1,28 @@
+{
+  "stem": "fig5",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:51:10.727828+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig5.pdf",
+      "sha256": "11eb1bd684d0ffe005481bc4ec070edbd3f8940344058dc3ac4a6c9dafec69e8"
+    },
+    "svg": {
+      "file": "fig5.svg",
+      "sha256": "dbad43fe3061feaeb1e46b93f3d856cff6cae0e48f6a80a35c06aa098d920719"
+    },
+    "png": {
+      "file": "fig5.png",
+      "sha256": "02d278e981b062b3b86ecc3964b5072f5a6634c5f38f86007aab007d6d1c5e66"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "908e5457c93c5270b3ff9969db517ce7083ce925cae28a73adf8a6c59bd16ae5"
+    }
+  ],
+  "notes": "2000 Haar isometries (seed 20261102) least singular value histogram and ECDF"
+}

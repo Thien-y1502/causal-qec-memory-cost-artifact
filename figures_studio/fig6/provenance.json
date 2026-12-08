@@ -1,0 +1,28 @@
+{
+  "stem": "fig6",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:52:45.274885+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig6.pdf",
+      "sha256": "4af520b4bb971a2856eeaf1e7ceb7be6ff47ff826c69244a1b31ea00ac393750"
+    },
+    "svg": {
+      "file": "fig6.svg",
+      "sha256": "ad13cd52a99179241d92db5765000a148aa0e61d6d388f59c9e9686cd6ddefac"
+    },
+    "png": {
+      "file": "fig6.png",
+      "sha256": "54cdd3fb9cd35f6e1f58eccd6bb150d887e91da815deaa4f3b492673753f0e87"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "b8fc5b65a3a015ee4dfef220ed1fdf26dc801f0f7465aff8a05acbcb71947d7c"
+    }
+  ],
+  "notes": "Prior-art Weyl/clock-shift optimal fidelity scaling F_opt = q^(m-n) for n=8, q=2,3"
+}

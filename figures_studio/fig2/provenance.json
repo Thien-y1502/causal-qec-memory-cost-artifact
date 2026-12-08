@@ -1,0 +1,28 @@
+{
+  "stem": "fig2",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:49:15.912645+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig2.pdf",
+      "sha256": "69f6bd0e1a3f4e28669ec6ec19b0baf3527a520b51fdb4143763489577d0802b"
+    },
+    "svg": {
+      "file": "fig2.svg",
+      "sha256": "668124d5b00f0ec8cc202be8e2caf9ef41a787d6fcec4660050e2e11e3efa791"
+    },
+    "png": {
+      "file": "fig2.png",
+      "sha256": "7150ef33c2b79614584147252c5f8ef5e6f53747cbe3680fd88c0d901142818f"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "9a6cc0f84c6f4c2246f543e1e3a9de70f2f2b11a932f32e9749b43275a87a134"
+    }
+  ],
+  "notes": "Bloch domain rank-deficient kernel ring vs full-rank SVD image ellipsoid"
+}

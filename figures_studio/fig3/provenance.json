@@ -1,0 +1,28 @@
+{
+  "stem": "fig3",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:49:18.120302+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig3.pdf",
+      "sha256": "af20d206c92fc7f7009458c538d06b23635ba7a512caf2e53fbbc3da72442b9f"
+    },
+    "svg": {
+      "file": "fig3.svg",
+      "sha256": "c5e02d3c2bf7eebe136b03d195d831bce01988d4e2423a3a80eafa03ce1f3b13"
+    },
+    "png": {
+      "file": "fig3.png",
+      "sha256": "1c0c1ed64d938f62fd43dfeba3f06c4237f1678cf0da2c81a301a80df40ad300"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "0207e15914a6e3de1464366ce5401e9490293c55b1dcf5ddfcb687b0d9a5477d"
+    }
+  ],
+  "notes": "Streamed-isometry minimum KL residual and singular-value spectrum (fixed T_Vtheta y-label)"
+}

@@ -1,0 +1,28 @@
+{
+  "stem": "fig4",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:49:20.528621+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig4.pdf",
+      "sha256": "79774bdb50c8ea4bf118682239d85350ef4cf01427d6a49a31853fc74eae9d13"
+    },
+    "svg": {
+      "file": "fig4.svg",
+      "sha256": "665ad70e68da94ed5e9ec564717ade3b352f1b2c43ad3d1f6138feb6bdf34b3e"
+    },
+    "png": {
+      "file": "fig4.png",
+      "sha256": "9f557f02c9ae1cf2546aa963baa313eecffc99d86e04eed3c29aa3dc0fcaf352"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "38131f2024ae855b4fb53732ee663399aefff007e43c460fc7afe69eaee2663e"
+    }
+  ],
+  "notes": "Exact 3D KL residual surface and parameter-domain contour plot"
+}
