@@ -21,7 +21,7 @@ s1 = float(r_theta["s1"])
 s2 = float(r_theta["s2"])
 s3 = float(r_theta["s3"])
 
-fig = plt.figure(figsize=(7.16, 3.35))
+fig = plt.figure(figsize=(7.16, 3.05))
 
 # Sphere mesh
 u = np.linspace(0, 2 * np.pi, 48)
@@ -38,7 +38,10 @@ ax1.plot(np.cos(phi), np.sin(phi), np.zeros_like(phi), color=OI["vermilion"], li
 ax1.plot([0, 0], [0, 0], [-1.30, 1.30], color=OI["slate"], linewidth=1.6, zorder=4)
 ax1.plot([-1.25, 1.25], [0, 0], [0, 0], color="#CBD5E1", linewidth=0.7)
 ax1.plot([0, 0], [-1.25, 1.25], [0, 0], color="#CBD5E1", linewidth=0.7)
-ax1.text(0, 0, 1.40, r"$n_z$", ha="center", va="bottom", fontsize=9.5, color=OI["black"])
+ax1.text(0, 0, 1.38, r"$n_z$", ha="center", va="bottom", fontsize=9.5, color=OI["black"])
+ax1.text(1.30, 0, -0.04, r"$n_x$", ha="left", va="center", fontsize=9.0, color=OI["slate"])
+ax1.text(0, 1.30, -0.04, r"$n_y$", ha="center", va="bottom", fontsize=9.0, color=OI["slate"])
+ax1.text2D(0.84, 0.76, r"$\ker(T_V)\cap\mathbb{S}^2$", transform=ax1.transAxes, ha="center", va="center", fontsize=8.8, fontweight="bold", color=OI["vermilion"])
 ax1.set_xlim(-1.15, 1.15)
 ax1.set_ylim(-1.15, 1.15)
 ax1.set_zlim(-1.15, 1.15)
@@ -57,8 +60,12 @@ ze = s3 * zs
 ax2.plot_surface(xe, ye, ze, rstride=2, cstride=2, color=OI["sky"], alpha=0.35, edgecolor=OI["blue"], linewidth=0.25)
 ax2.scatter([0], [0], [0], color=OI["vermilion"], s=32, zorder=6)
 ax2.plot([0, 0], [0, 0], [0, s3], color=OI["vermilion"], linewidth=2.2, zorder=6)
+ax2.text(0.08, 0.08, s3 * 0.55, r"$s_{\min}$", ha="left", va="center", fontsize=9.2, fontweight="bold", color=OI["vermilion"])
+ax2.text(-0.12, -0.12, -0.10, r"$0$", ha="right", va="top", fontsize=9.0, color=OI["slate"])
 ax2.plot([-1.15, 1.15], [0, 0], [0, 0], color="#CBD5E1", linewidth=0.7)
 ax2.plot([0, 0], [-1.15, 1.15], [0, 0], color="#CBD5E1", linewidth=0.7)
+ax2.text(1.20, 0, -0.04, r"$n_x$", ha="left", va="center", fontsize=9.0, color=OI["slate"])
+ax2.text(0, 1.20, -0.04, r"$n_y$", ha="center", va="bottom", fontsize=9.0, color=OI["slate"])
 ax2.set_xlim(-1.05, 1.05)
 ax2.set_ylim(-1.05, 1.05)
 ax2.set_zlim(-1.05, 1.05)
@@ -69,7 +76,7 @@ ax2.set_title(r"(b) Full rank: $T_{V_\theta}(\mathbb{S}^2)$", fontsize=10.0, pad
 ax2.text2D(0.5, -0.06, rf"$\theta=0.7,\ s_{{\min}}={s3:.4f},\ d_{{\min}}=2$",
            transform=ax2.transAxes, ha="center", va="top", fontsize=9.5, color=OI["blue"])
 
-fig.subplots_adjust(left=0.03, right=0.97, top=0.88, bottom=0.14, wspace=0.08)
+fig.subplots_adjust(left=0.03, right=0.97, top=0.90, bottom=0.10, wspace=0.08)
 export_figure(
     fig,
     OUT,

@@ -43,31 +43,32 @@
 \draw[lineq] (E.east) -- node[lbl, pos=0.25, above=2.5pt, align=center, text=oiVerm]{counted\\$M$} (M.west);
 \draw[lineq] (M.east) -- node[lbl, above=2.5pt, text=oiVerm]{memory $M$} (D.west);
 
-% Delayed physical B route (orthogonal over top)
-\draw[lineb] (N.north) -- ++(0,9mm) -| node[lbl, pos=0.25, above=2pt, text=oiBlue]{delayed $B$ (unavailable before causal cut)} (D.north);
+% Delayed physical B route (orthogonal over top, label strictly left of causal cut)
+\draw[lineb] (N.north) -- ++(0,9mm) -| (D.north);
+\node[lbl, text=oiBlue, anchor=south] at ($(N.north)!0.52!(E.north) + (0, 10.5mm)$) {delayed $B$ (unavailable before causal cut)};
 
-% Classical feed-forward route (orthogonal below)
-\draw[linec] (E.south) |- node[lbl, pos=0.63, below=3pt, text=oiGreen]{outcome $c$} (C.west);
+% Classical feed-forward route (orthogonal below, outcome c inside container above dashed border)
+\draw[linec] (E.south) |- node[lbl, pos=0.63, above=2.5pt, text=oiGreen]{outcome $c$} (C.west);
 \draw[linec] (C.east) -| node[lbl, pos=0.33, below=3pt, text=oiGreen]{classical feed-forward} (D.south);
 
 % Causal cut divider between E and M
 \coordinate (cutmid) at ($(E.east)!0.5!(M.west)$);
 \coordinate (topcut) at ($(cutmid) + (0, 23mm)$);
-\coordinate (botcut) at ($(cutmid) + (0,-26mm)$);
+\coordinate (botcut) at ($(cutmid) + (0,-30mm)$);
 \draw[dashed, line width=0.85pt, draw=oiSlate!70] (botcut) -- (topcut);
 \node[lbl, font=\rmfamily\small\bfseries, text=oiSlate, anchor=south, yshift=2pt] at (topcut) {causal cut};
 
-% Region background boxes
+% Region background boxes with flush corner headers
 \begin{scope}[on background layer]
   \node[draw=oiBlue!40, dashed, rounded corners=4pt, fill=fillBlue!35,
         fit=(N)(E)(topcut -| E.east)(botcut -| N.west),
-        inner xsep=5pt, inner ysep=3pt,
-        label={[font=\rmfamily\small\bfseries, text=oiBlue]above left:EARLY ACCESS}] {};
+        inner xsep=5pt, inner ysep=3pt] (earlybox) {};
   \node[draw=oiVerm!40, dashed, rounded corners=4pt, fill=fillVerm!30,
         fit=(M)(D)(C)(topcut -| D.east)(botcut -| D.east),
-        inner xsep=5pt, inner ysep=3pt,
-        label={[font=\rmfamily\small\bfseries, text=oiVerm]above right:LATE ACCESS}] {};
+        inner xsep=5pt, inner ysep=3pt] (latebox) {};
 \end{scope}
+\node[font=\rmfamily\small\bfseries, text=oiBlue, anchor=south west, inner sep=2pt] at (earlybox.north west) {EARLY ACCESS};
+\node[font=\rmfamily\small\bfseries, text=oiVerm, anchor=south east, inner sep=2pt] at (latebox.north east) {LATE ACCESS};
 
 \end{tikzpicture}
 \end{document}

@@ -10,7 +10,7 @@ for cand in [OUT.parent, PAPER_DIR.parent / "_SHARED_Q1_STUDIO_V2"]:
     if (cand / "q1_figure_kit.py").exists():
         sys.path.insert(0, str(cand))
         break
-from q1_figure_kit import OI, apply_style, style_axes, export_figure, place_top_legend
+from q1_figure_kit import OI, apply_style, style_axes, export_figure, place_panel_top_legend
 
 apply_style(preset="ieee_journal", base_font=9.5, title_font=10.5, tick_font=9.0, legend_font=9.0)
 
@@ -25,7 +25,7 @@ r_curve = (np.sin(th) ** 2) / np.sqrt(2.0)
 s1_curve = np.sqrt(2.0) * np.sin(th)
 s3_curve = np.sqrt(2.0) * (np.sin(th) ** 2)
 
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.16, 3.45))
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.16, 3.25), constrained_layout=True)
 
 # Panel (a)
 ax1.plot(th, r_curve, color=OI["blue"], linewidth=2.1, label=r"$\sin^2\theta / \sqrt{2}$")
@@ -56,8 +56,8 @@ ax2.set_title("(b) Exact rank-certificate spectrum", fontsize=10.0, pad=6)
 style_axes(ax2, grid="major")
 ax2.xaxis.grid(False)
 
-fig.tight_layout(w_pad=1.8)
-place_top_legend(fig, ncol=3, y=1.01, fontsize=8.8)
+place_panel_top_legend(ax1, ncol=2, fontsize=8.4, title_above=False)
+place_panel_top_legend(ax2, ncol=2, fontsize=8.2, title_above=False)
 export_figure(
     fig,
     OUT,
