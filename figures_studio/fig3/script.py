@@ -56,8 +56,8 @@ ax2.set_title("(b) Exact rank-certificate spectrum", fontsize=10.0, pad=6)
 style_axes(ax2, grid="major")
 ax2.xaxis.grid(False)
 
-place_panel_top_legend(ax1, ncol=2, fontsize=8.4, title_above=False)
-place_panel_top_legend(ax2, ncol=2, fontsize=8.2, title_above=False)
+place_panel_top_legend(ax1, ncol=2, fontsize=8.5, title_above=False)
+place_panel_top_legend(ax2, ncol=2, fontsize=8.5, title_above=False)
 export_figure(
     fig,
     OUT,
