@@ -2,7 +2,7 @@
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Reproducible figure datasets, Haar isometry stress samples, and provenance manifests for Exact Quantum-Memory Cost for Causal Quantum Error Correction.
+Deterministic exact rank verification, exact-vs-approximate projective fidelity comparisons, Corollary 8 perturbation tests, qutrit counterexample, Haar isometry stress samples, and provenance manifests.
 
 ## Repository Structure
 
