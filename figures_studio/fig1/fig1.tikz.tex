@@ -26,34 +26,34 @@
     lineq/.style={-{Stealth[length=2.4mm,width=1.6mm]}, line width=1.1pt, draw=oiVerm},
     lineb/.style={-{Stealth[length=2.4mm,width=1.6mm]}, line width=0.95pt, draw=oiBlue, densely dotted},
     linec/.style={-{Stealth[length=2.4mm,width=1.6mm]}, line width=0.95pt, draw=oiGreen, dashed},
-    lbl/.style={font=\rmfamily\small, fill=white, inner sep=1.5pt}
+    lbl/.style={font=\rmfamily\small, inner sep=1.5pt}
 ]
 
 % Main row nodes
 \node[proc] (N) {\textbf{Correlated Process}\\$\mathcal{N}:L \to A\otimes B$};
-\node[inst, right=10mm of N] (E) {\textbf{Early Instrument}\\$\{\mathcal{E}_c: A \to M\}$};
-\node[mem, right=14mm of E] (M) {\textbf{Coherent Storage}\\$\dim M \le d$};
-\node[proc, right=12mm of M] (D) {\textbf{Late Decoder}\\$\mathcal{D}_c: M\otimes B \to L$};
+\node[inst, right=13mm of N] (E) {\textbf{Early Instrument}\\$\{\mathcal{E}_c: A \to M\}$};
+\node[mem, right=28mm of E] (M) {\textbf{Coherent Storage}\\$\dim M \le d$};
+\node[proc, right=20mm of M] (D) {\textbf{Late Decoder}\\$\mathcal{D}_c: M\otimes B \to L$};
 
 % Classical history node below M
-\node[clas, below=12mm of M] (C) {\textbf{Classical History} $c$};
+\node[clas, below=13mm of M] (C) {\textbf{Classical History} $c$};
 
-% Orthogonal paths
-\draw[linep] (N.east) -- node[lbl, above=2pt, text=oiSlate]{early $A$} (E.west);
-\draw[lineq] (E.east) -- node[lbl, above=2pt, text=oiVerm]{counted $M$} (M.west);
-\draw[lineq] (M.east) -- node[lbl, above=2pt, text=oiVerm]{memory $M$} (D.west);
+% Orthogonal paths (labels placed cleanly away from box borders and causal cut line)
+\draw[linep] (N.east) -- node[lbl, above=2.5pt, text=oiSlate]{early $A$} (E.west);
+\draw[lineq] (E.east) -- node[lbl, pos=0.25, above=2.5pt, align=center, text=oiVerm]{counted\\$M$} (M.west);
+\draw[lineq] (M.east) -- node[lbl, above=2.5pt, text=oiVerm]{memory $M$} (D.west);
 
 % Delayed physical B route (orthogonal over top)
-\draw[lineb] (N.north) -- ++(0,9mm) -| node[lbl, pos=0.25, above=1.5pt, text=oiBlue]{delayed $B$ (unavailable before causal cut)} (D.north);
+\draw[lineb] (N.north) -- ++(0,9mm) -| node[lbl, pos=0.25, above=2pt, text=oiBlue]{delayed $B$ (unavailable before causal cut)} (D.north);
 
 % Classical feed-forward route (orthogonal below)
-\draw[linec] (E.south) |- node[lbl, pos=0.72, above=2pt, text=oiGreen]{outcome $c$} (C.west);
-\draw[linec] (C.east) -| node[lbl, pos=0.28, above=2pt, text=oiGreen]{classical feed-forward} (D.south);
+\draw[linec] (E.south) |- node[lbl, pos=0.63, below=3pt, text=oiGreen]{outcome $c$} (C.west);
+\draw[linec] (C.east) -| node[lbl, pos=0.33, below=3pt, text=oiGreen]{classical feed-forward} (D.south);
 
 % Causal cut divider between E and M
 \coordinate (cutmid) at ($(E.east)!0.5!(M.west)$);
 \coordinate (topcut) at ($(cutmid) + (0, 23mm)$);
-\coordinate (botcut) at ($(cutmid) + (0,-24mm)$);
+\coordinate (botcut) at ($(cutmid) + (0,-26mm)$);
 \draw[dashed, line width=0.85pt, draw=oiSlate!70] (botcut) -- (topcut);
 \node[lbl, font=\rmfamily\small\bfseries, text=oiSlate, anchor=south, yshift=2pt] at (topcut) {causal cut};
 

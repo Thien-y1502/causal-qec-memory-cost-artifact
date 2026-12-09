@@ -1,8 +1,8 @@
-# Exact Quantum-Memory Cost for Causal Quantum Error Correction at a Qubit Cut
+# Exact Quantum-Memory Cost for Causal Quantum Error Correction at a Qubit Cut — Reproducibility & Figure Artifact
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Deterministic exact rank verification, exact-vs-approximate projective fidelity comparisons, Corollary 8 perturbation tests, qutrit counterexample, Haar isometry stress samples, and provenance manifests.
+Causal QEC rank-certificate verification, Haar-isometry ensemble checks, and figure pipelines.
 
 ## Repository Structure
 

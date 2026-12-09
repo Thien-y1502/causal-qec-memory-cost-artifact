@@ -1,6 +1,6 @@
 {
-  "title": "Exact Quantum-Memory Cost for Causal Quantum Error Correction at a Qubit Cut: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)",
-  "description": "Deterministic exact rank verification, exact-vs-approximate projective fidelity comparisons, Corollary 8 perturbation tests, qutrit counterexample, Haar isometry stress samples, and provenance manifests.",
+  "title": "Exact Quantum-Memory Cost for Causal Quantum Error Correction at a Qubit Cut \u2014 Reproducibility & Figure Artifact: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)",
+  "description": "Causal QEC rank-certificate verification, Haar-isometry ensemble checks, and figure pipelines.",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
